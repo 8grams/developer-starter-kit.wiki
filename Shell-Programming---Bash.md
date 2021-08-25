@@ -1,5 +1,3 @@
-# Shell Programming - Bash
-
 This chapter discuss shell programming. Just as stated in previous chapter, shell is a userland software which provides a text user interface to give command using internal built-in commands and also manage program execution and process, therefore its main function is as command interpreter. User write commands in shell then whenever user push __Enter__ button, shell will interprets and runs the command. Shell also provides a set of programming language constructs which enable developer to automate tasks or doing any other repetitive tasks. This chapter discuss how to create the shell script for that purposes.
 
 ## What is Shell Script?
