@@ -1,5 +1,3 @@
-# OS Basic
-
 This chapter discuss some fundamental topics in operating system. __Operating System (OS)__ is a vital component of computer system which provides bridge between hardware and other software. OS is a primary component which has to be installed first prior to other software on the computer.
 
 ```
